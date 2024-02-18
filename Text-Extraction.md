@@ -1,5 +1,3 @@
-# Text Extraction
-
 This page explains the text extraction pipeline, extraction types, and the outputs. 
 
 For how to run the text extraction pipeline, please refer to the [README](https://github.com/ml4ai/dass-wills/blob/240889605594c36d692f48f023cff37673f4a7f8/text2extractions/README.md).
