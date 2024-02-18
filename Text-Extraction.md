@@ -31,7 +31,7 @@ The extractions from the sentences from a single will text is assembled into a s
 - Any entities referring to the same real world entity are grouped together (through the coreference resolution using `spacy`)
 - Entity ids and event ids are updated
 
-The final result of the assembly is a single `json` file. The output file's format can be found from the [Output](https://github.com/ml4ai/dass-wills/wiki/Text-Extraction/_edit#output) section below.
+The final result of the assembly is a single `json` file. The output file's format can be found from the [Output](https://github.com/ml4ai/dass-wills/wiki/Text-Extraction/#output) section below.
 
 ## Extractions
 
